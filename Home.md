@@ -1,1 +1,1 @@
-Welcome to the PersonalDiary wiki!
+В данной wiki представлен отчет по учебной практике
